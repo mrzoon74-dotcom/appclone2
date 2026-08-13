@@ -1,0 +1,6 @@
+{
+  "name": "Clon by Arif",
+  "description": "Android App Cloner and management suite with Material 3 design and Android project source exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
